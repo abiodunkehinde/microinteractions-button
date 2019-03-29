@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Micro Button</title>
+  <style>
+    body { background: #f1f2f6; height: 100vh; display: flex; justify-content: center; align-items: center; margin: 0; }
+    .mbtn { padding: 15px 40px; background: #f368e0; color: white; border: none; border-radius: 50px; font-size: 1.1em; cursor: pointer; position: relative; overflow: hidden; transition: 0.3s; }
+    .mbtn::after { content:''; position: absolute; width: 0; height: 100%; background: rgba(255,255,255,0.3); left: 50%; top: 0; transition: 0.3s; }
+    .mbtn:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(243,104,224,0.3); }
+    .mbtn:active::after { width: 100%; left: 0; }
+  </style>
+</head>
+<body>
+  <button class="mbtn">Hover & Click</button>
+</body>
+</html>
